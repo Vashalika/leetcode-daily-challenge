@@ -18,6 +18,8 @@ contains my daily LeetCode solutions.
 | Day | Problem | Difficulty | Language | Status |
 |---|---|---|---|---|
 | 1 | [LC 1: Two Sum](https://leetcode.com/problems/two-sum/) | Easy | C++ | Accepted |
+| 2 | [LC 1: Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | C++ | Accepted |
+
 
 ## 📂 Repository Structure
 
@@ -26,6 +28,8 @@ leetcode-daily-challenge/
 ├── README.md
 ├── C++/
 │   └── 0001_Two_Sum.cpp
+│   └── 0002_Add_Two_Numbers.cpp
+
 └── Python/
 ```
 
