@@ -13,12 +13,12 @@ contains my daily LeetCode solutions.
 - C++
 - Python
 
-## 📊 Progress
+  ## 📊 Progress
 
-| Day | Problem | Difficulty | Language | Status |
+| Day | Problem | Difficulty | Language | Code |
 |---|---|---|---|---|
-| 1 | [LC 1: Two Sum](https://leetcode.com/problems/two-sum/) | Easy | C++ | Accepted |
-| 2 | [LC 2: Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | C++ | Accepted |
+| 1 | [LC 1: Two Sum](https://leetcode.com/problems/two-sum/) | Easy | C++ | [🔗 View Code](https://github.com/Vashalika/leetcode-daily-challenge/blob/main/C%2B%2B/0001_Two_Sum.cpp) |
+| 2 | [LC 2: Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | C++ | [🔗 View Code](https://github.com/Vashalika/leetcode-daily-challenge/blob/main/C%2B%2B/0002_Add_Two_Numbers.cpp) |
 
 
 ## 📂 Repository Structure
