@@ -20,7 +20,6 @@ contains my daily LeetCode solutions.
 | 1 | [LC 1: Two Sum](https://leetcode.com/problems/two-sum/) | Easy | C++ | [🔗 View Code](https://github.com/Vashalika/leetcode-daily-challenge/blob/main/C%2B%2B/0001_Two_Sum.cpp) |
 | 2 | [LC 2: Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | C++ | [🔗 View Code](https://github.com/Vashalika/leetcode-daily-challenge/blob/main/C%2B%2B/0002_Add_Two_Numbers.cpp) |
 | 3 | [LC 3: Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | C++ | [🔗 View Code](https://github.com/Vashalika/leetcode-daily-challenge/blob/main/C%2B%2B/0003_Longest_Substring_Without_Repeating_Characters.cpp) |
-
 ## 📂 Repository Structure
 
 ```text
